@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        header{
+            height: 70px;
+            width: 100%;
+            background: linear-gradient(to right, #000000, #0f9b0f);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: white;
+            padding: 20px;
+        }
+        header img{
+            height: 50px;
+            width: 180px;
+            border-radius: 10px;
+        }
+        nav{
+            width: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+        }
+        nav a{
+            color: white;
+            font-size: large;
+            text-decoration: none;
+        }
+        nav a:hover{
+            color: greenyellow;
+            border-bottom: 2px solid greenyellow;
+            border-radius: 5px;
+        }
+        main{
+            text-align: center;
+            margin-top: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            color: #0f9b0f;
+        }
+        #cart-items{
+            width: auto;
+            height: auto;
+            
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+        .cart-items{
+            margin: 30px;
+            height: 250px;
+            width: 250px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: #a8e063;
+            border-radius: 20px;
+        }
+        .cart-items img{
+            border-radius: 10px;
+        }
+        .cart-items button{
+            height: 40px;
+            width: 150px;
+            border-color: #0f9b0f;
+            background-color: #0f9b0f;
+            color: white;
+            border-radius: 10px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: large;
+        }
+        .cart-items button:hover{
+            background-color: white;
+            color: #0f9b0f;
+            cursor: pointer;
+        }
+        .cart-summary{
+            background: linear-gradient(to right, #56ab2f, #a8e063);
+            height: 200px;
+            width: 23%;
+            border-radius: 20px;
+            margin: 20px;
+            margin-left: 40%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .cart-summary button{
+            height: 40px;
+            width: 180px;
+            border-color: #0f9b0f;
+            background-color: #0f9b0f;
+            color: white;
+            font-size: large;
+            font-family: 'Times New Roman', Times, serif;
+            border-radius: 10px;
+        }
+        .cart-summary button:hover{
+            background-color: white;
+            color: #0f9b0f;
+            cursor: pointer;
+        }
+    </style>
+    <!-- <style>
+        *{
+            padding: 0%;
+            margin: 0%;
+            box-sizing: border-box;
+        }
+        header{
+            height: 70px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            /* justify-content: space-between; */
+            gap: 1000px;
+
+            background: linear-gradient(to right,#2193b0,#1f21a7);
+            color: aliceblue;
+        }
+        nav{
+            display: flex;
+            gap: 25px;
+        }
+        nav a{
+            text-decoration: none;
+            font-size: 18px;
+            color: aliceblue;
+        }
+        nav a:hover{
+            border-bottom: 2px solid orangered;
+        }
+        /* .cart-items{
+            height: 250px;
+            width: 250px;
+            border-radius: 15px;
+
+
+            background: #a5fecb;
+            display: flex;
+        flex-direction: column;
+           align-items: center;
+           justify-content: space-around;
+           
+        } */
+        main h2{
+            text-align: center;
+            margin-top: 20px;
+        } -->
+    <!-- </style> -->
+</head>
+<body>
+    <header>
+        <h1>FUNKY </h1>
+        <nav>
+            <a href="./home.html">Home Page</a>
+            <a href="./cartPage.html">Cart Page</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Your cart Items</h2>
+    </main>
+
+    <section id="cart-items">
+
+    </section>
+
+    <section class="cart-summary">
+        <h2 id="total"></h2>
+        <button onclick="clearCart()">Clear Cart</button>
+        <button onclick="checkOut()">Checkout</button>
+
+        
+
+    </section>
+</body>
+<script src="./script/cartPage.js"></script>
+</html>

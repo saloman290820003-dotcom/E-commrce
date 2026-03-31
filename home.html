@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+#h{
+    background-color: cornflowerblue;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#e5e5e5;
+}
+
+/* TOP BAR */
+#h{
+background-color:cornflowerblue;
+text-align:center;
+padding:5px;
+}
+
+/* NAVBAR */
+.navbar{
+height:70px;
+width:100%;
+background:linear-gradient(to right,#5433ff,#20bdff,#a5fecb);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 20px;
+}
+
+.logo{
+font-size:25px;
+
+color:rgb(236, 7, 236);
+}
+
+.list ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.list a{
+color:white;
+font-size:18px;
+text-decoration:none;
+}
+
+#searchBox{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+input{
+padding:5px 10px;
+border-radius:20px;
+border:none;
+}
+
+#icon{
+background:#5433ff;
+padding:15px;
+}
+
+/* HERO */
+.main{
+padding:50px;
+margin:30px auto;
+width:80%;
+background:#43addf;
+text-align:center;
+border-radius:10px;
+}
+
+/* PRODUCTS */
+#product-lists{
+margin:40px auto;
+width:85%;
+display:flex;
+flex-wrap:wrap;
+justify-content:flex-start;   /* FIX */
+align-items:flex-start;       /* FIX */
+gap:20px;
+}
+
+.product-card{
+height:250px;
+width:250px;
+border-radius:15px;
+background:#a5fecb;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:space-around;
+padding:10px;
+}
+
+.product-card button{
+height:40px;
+width:200px;
+border-radius:10px;
+background:#43addf;
+border:2px solid #5433ff;
+color:white;
+cursor:pointer;
+}
+
+.product-card img{
+border-radius:10px;
+}
+
+/* FOOTER */
+.footer{
+background:#3fd6b5;
+display:flex;
+padding:20px;
+}
+
+.footer aside{
+flex:1;
+padding:10px;
+}
+
+h2{
+text-align:center;
+margin:20px 0;
+color:white;
+}
+    </style>
+    
+</head>
+<body>
+
+
+    <aside id="h">
+    <marquee behavior="" direction=""><b>Welcome To Home Page</b></marquee>
+    </aside>
+
+    <!-- headbar -->
+    <nav class="navbar">
+
+        <aside class="logo" ><a href="home.html"> <b><i>FUNKY</i></b></a></b></aside>
+    <!-- ----------------------------- -->
+
+        <aside class="list">
+            <ul>
+                <li><a href="#">Book</a></li>
+                <li><a href="#">Sports Items</a></li>
+                <li><a href="#">Groceries</a></li>
+                <li><a href="#">Fashion Clothes</a></li>
+            </ul>
+        </aside>
+
+     <!-- ----------------------------- -->
+
+    <div id="searchBox">
+   <input id="searchInput" type="search" placeholder="🔍 search products">
+   <img src="" alt="" id="personImage">
+   <div>
+      <a href="./cartPage.html">🛒cart</a>
+      <span id="cart-count"></span>
+   </div>
+</div>
+
+
+      <!-- ----------------------------- -->
+
+      <aside id="icon"><h3 id="ico">👤</h3></aside>
+
+    </nav>
+     <!-- -------------head END---------------- -->
+
+
+
+    <!-- --------------main container-------------- -->
+     <section class="main">
+        <h1>Your EveryDay Shopping Destination</h1>
+        <br>
+        <h2 ><B>FUNKY</B></h2>
+        <h4><b>shop</b>:Sports Items, Fashion Clothes, Book, Groceries</h4>
+        <br>
+        <button id="but"> Get Started</button>
+     </section>
+
+
+
+    <!----------------Product Containeer------->
+    <h2>All Product</h2>
+     <section id="product-lists">
+        
+     </section>
+     <!----------------Product Containeer end------->
+
+
+
+     <!-- -------------main END---------------- -->
+
+
+     <!-- ----------------Footer---------------- -->
+
+     <footer class="footer">
+
+        <aside id="about">
+            <h2><b>About</b></h2>
+
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero impedit illo temporibus pariatur mollitia blanditiis, provident explicabo numquam 
+            <br><br>
+            📁🗃️📂</p>
+            <h5>🔒 Secure Online Payment</h5> 
+        </aside>
+        <!-- ------------------------------- -->
+        <aside id="categories">
+            <h2>categories</h2>
+            <ul id="cat">
+                <li>Books</li>
+                <li>Groceries</li>
+                <li>Sports Items</li>
+                <li>Fashion Clothes</li>
+                <li>Other Items....</li>
+
+            </ul>
+            
+        </aside>
+           <!-- ------------------------------ -->
+        <aside id="items">
+            <h2>Items</h2>
+            <ul>
+                <li>Shirt</li>
+                <li>Pants</li>
+                <li>Sports Items</li>
+                <li>t-shirts</li>
+                <li>Other Items....</li>
+
+            </ul>
+             
+        </aside>
+        <!-- ----------------------------------- -->
+        <aside id="contact">
+            <h2>Contact Us</h2>
+            <h5>funky@email.com</h5>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique ad distinctio, reiciendis dignissimos, </p>
+            
+        </aside>
+
+     </footer>
+     <!-- ----------------Footer end---------------- -->
+</body>
+<script src="./script/homepage.js"></script>
+</html>
+
